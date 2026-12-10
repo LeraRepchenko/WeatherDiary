@@ -1,0 +1,40 @@
+# Каталоги сборки (в том числе внешний .build/qt/...)
+build/
+debug/
+release/
+*.debug
+.qmake.stash
+Makefile
+Makefile.*
+object_script.*
+
+# Промежуточные файлы компиляции и сгенерированный код
+*.o
+*.obj
+moc_*
+qrc_*
+ui_*
+*.gch
+
+# Бинарники и библиотеки
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# Файлы Qt Creator и пользовательские настройки
+*.user
+*.user.*
+CMakeLists.txt.user*
+
+# Кэш ответов сервиса и дневник наблюдений.
+# По умолчанию они лежат в каталоге данных пользователя
+# (QStandardPaths::AppDataLocation), но при переопределении
+# WEATHERDIARY_CACHE_DIR могут оказаться рядом с проектом.
+cache/
+cache-selftest/
+diary.json
+*-cache.json
+*.cache.json
